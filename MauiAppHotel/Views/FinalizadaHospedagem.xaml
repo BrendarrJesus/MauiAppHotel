@@ -2,36 +2,34 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="MauiAppHotel.Views.FinalizadaHospedagem">
-    <VerticalStackLayout>
+    <VerticalStackLayout BackgroundColor="{StaticResource Secondary}">
         <Label 
             Text="Reserva Realizado com Sucesso!"
             FontFamily="OpenSans-Semibold"
             FontSize="40"
             HorizontalOptions="CenterAndExpand"
-            TextColor="{StaticResource MidnightBlue}" />
+            TextColor="{StaticResource MidnightBlue}"
+            BackgroundColor="{StaticResource Secondary}"/>
 
-        <Frame Margin="10" HorizontalOptions="CenterAndExpand">
+        <Frame Margin="10" HorizontalOptions="CenterAndExpand"
+               BackgroundColor="{StaticResource PrimaryDark}">
             <VerticalStackLayout>
-                <Label Text="Quarto escolhido: " FontSize="20"/>
-                <Label Text="{Binding QuartoSelecionado.Descricao}"
-                FontSize="20"/>
-                <Label Text="Adultos: " FontSize="20"/>
-                <Label Text="{Binding QntAdultos}"
-                FontSize="20"/>
-                <Label Text="Crianças: " FontSize="20"/>
-                <Label Text="{Binding QntCriancas}"
-                FontSize="20"/>
-                <Label Text="Dias reservados: " FontSize="20" />
-                <Label Text="{Binding Estadia}"
-                FontSize="20"/>
-                <Label Text="Valor da estádia: " FontSize="20" />
-                <Label Text="{Binding ValorTotal, StringFormat='{}{0:c}'}"
-                FontSize="20"/>
+                <Label Text="Quarto escolhido: " FontSize="20" TextColor="Black"/>
+                <Label Text="{Binding QuartoSelecionado.Descricao}"/>
+                <Label Text="Adultos: " TextColor="Black" FontSize="20"/>
+                <Label Text="{Binding QntAdultos}" />
+                <Label Text="Crianças: " FontSize="20" TextColor="Black"/>
+                <Label Text="{Binding QntCriancas}"/>
+                <Label Text="Dias reservados: " FontSize="20" TextColor="Black"/>
+                <Label Text="{Binding Estadia}"/>
+                <Label Text="Valor da estádia: " FontSize="20" TextColor="Black"/>
+                <Label Text="{Binding ValorTotal, StringFormat='{}{0:c}'}"/>
             </VerticalStackLayout>
         </Frame>
 
         <Button Text="Voltar" Clicked="Button_Clicked"
                 BackgroundColor="{StaticResource MidnightBlue}"
+                TextColor="White"
                 HorizontalOptions="CenterAndExpand"/>
 
     </VerticalStackLayout>
